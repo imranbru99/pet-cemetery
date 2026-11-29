@@ -249,5 +249,7 @@ Staff: grounds and ceremony records."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
